@@ -1,0 +1,8 @@
+## Why does this exist
+This is a personal project to show I do know how to use AngularJS to make dynamic websites and react to input by a user. The webpages all have their own controllers that load data for the pages and receive input from the user to change pages or change the backend data. I also used CSS Tailwind, Python's Flask library, and Python's SQLite3 library. CSS Tailwind has a lot of well-defined pages on how to style different elements like buttons and divs. Flask allowed me to quickly build up API and routing endpoints for this app without all the extra libraries that a Java backend needs. SQLite3 was used since it was the most convenient for objects in relational databases, but I now realize there are other packages that can take care of these SQL operations for me.
+
+## What does it do
+Currently, it just shows a patient some information on their profile and medicines they have been prescribed. It would be nice to add a doctor table to allow a doctor to view their patients and update their prescription information or add some extra information for the patient. In a real situation with HIPPA a lot of this data would need to be more secure and hidden.
+
+## What it will lack
+It lacks authentication and probably some of the professional techniques for a real website. I use sessionStorage and tracking of sessions to enforce logins. A real page would use JWT authentication tokens to make sure nobody can overstep their privileges. I also do not have a team helping me develop this, so my web page is likely lacking more ideas that would make it better. Testing documentation is not present since I would just run system tests to make sure everything works properly.
