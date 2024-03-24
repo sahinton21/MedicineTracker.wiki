@@ -5,8 +5,8 @@ In each column is the specific REST API method GET, PUT, POST, DELETE
 I also will include a short description of the expected request body and response.
 
 The endpoints will start with the roo '/' and any wildcards will be within angle brackets. 
-ex) /example/<wildcard>/level/<variable>
+ex) /example/\<wildcard>/level/\<variable>
 
 || GET | PUT | POST | DELETE |
 |----|----|----|----|----|
-|/user/<name>|Not Implemented<br> Will|||
+|/user/\<name>|Not Implemented<br> Will|||
