@@ -10,5 +10,4 @@ ex) /example/\<wildcard>/level/\<variable>
 || GET | PUT | POST | DELETE |
 |----|----|----|----|----|
 |/user/\<name>|Used in the profile page to get the user's information. On success, a 200 status is returned along with the user profile. On failure, a 404 status is returned since the user does not exist |Not Implemented<br> Will Edit a user's profile|Not Implemented<br>Creates a new user|Illegal|
-
-|/med/\<userid>/|Gets the medicines in the meds table associated with our user's ID. |||
+|/med/\<userid>/|Gets the medicines in the meds table associated with our user's ID. On a success, a 200 status is returned along with an array of JSON objects representing the medicines a user is taking. On a failure, a 404 status is returned since there are no medicines for the given user ID|Not Implemented<be> Will be for editing a medicine|Creates a new medicine using a form for the name and milligram amount of the medicine. The request body requires an amount that is an integer with a value more than 0 and a name string. On success, a 200 status is returned and the medicine is successfully committed to our database. On a failure, a 400 status is returned since the user made a mistake in the input| 
