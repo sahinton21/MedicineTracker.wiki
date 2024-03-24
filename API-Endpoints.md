@@ -9,4 +9,4 @@ ex) /example/\<wildcard>/level/\<variable>
 
 || GET | PUT | POST | DELETE |
 |----|----|----|----|----|
-|/user/\<name>|Not Implemented<br> Will|||
+|/user/\<name>|Used in the profile page to get the user's information|Not Implemented<br> Will Edit a user's profile|Not Implemented<br>Creates a new user|Illegal|
